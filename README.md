@@ -66,10 +66,6 @@ g++ -std=c++17 -Wall -Wextra Day-01-Basics/Solutions/D01Q01.cpp -o solution
 - Match the sample output format; do not print extra interactive prompts when testing. Ignore trailing spaces unless the problem is a pattern exercise; preserve leading and internal spaces in patterns.
 - Each example demonstrates one test only. Try additional edge cases and input ranges.
 
-## GitHub setup
-
-See [SETUP.md](SETUP.md) for publishing this folder as your own GitHub repository.
-
 ---
 
 Created for consistent daily practice, one problem at a time.
